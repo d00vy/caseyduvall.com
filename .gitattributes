@@ -1,0 +1,4 @@
+# Release PDFs and images are binary; do not normalize their bytes.
+*.pdf binary
+*.webp binary
+*.png binary
