@@ -10,9 +10,11 @@
   </a>
 </p>
 
-This is a simple landing page I created in 2019 to have something available on [caseyduvall.com](caseyduvall.com). It looks nice and loads very quickly, and offers a few links to things like my [GitHub](https://github.com/d00vy) and [LinkedIn](https://www.linkedin.com/in/casey-duvall/) profiles, my [personal website](https://d00vy.com/) and email, and a downloadable PDF copy of my resume.
+This is my professional landing page at [caseyduvall.com](https://caseyduvall.com/), with a short introduction, selected experience, public résumé, and links to [GitHub](https://github.com/d00vy), [LinkedIn](https://www.linkedin.com/in/casey-duvall/) and my [personal website](https://d00vy.com/).
 
-Nothing special about the design, just a brief customization of [Aerial by HTML5 UP](https://html5up.net/aerial).
+I originally built the site in 2019 as a customization of [Aerial by HTML5 UP](https://html5up.net/aerial) (Creative Commons Attribution 3.0). The current layout is a rewrite of my landing page that retains my personal identity and doorway image, with the original template code preserved in Git history. For the historical template attribution and current icon licensing, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+The site remains static HTML/CSS; no framework or build step is required. Preview it locally by serving the project directory (for example, `python3 -m http.server`) and opening the homepage.
 
 ---
 
